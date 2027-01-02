@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.5.1
+ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.7.0
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -10,7 +10,7 @@ COPY rootfs /
 
 # Setup base
 ARG BUILD_ARCH=amd64
-ARG AIRCAST_VERSION="1.12.4"
+ARG AIRCAST_VERSION="1.12.8"
 RUN \
     apt-get update \
     && apt-get install -y --no-install-recommends \
