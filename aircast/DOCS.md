@@ -158,6 +158,14 @@ separately. Every time it finds a new device, it will be added to that file.
 > **NOTE**: It is HIGHLY recommended to stop the app before making changes
 > to the configuration file manually.
 
+The audio format sent to the Chromecast devices is set with `<codec>`, in the
+`<common>` section or for each `<device>`. It can be `flac` (the default),
+`mp3`, `aac`, or `wav`. For `mp3` and `aac`, you can add a bitrate, e.g.,
+`<codec>mp3:192</codec>`.
+
+If a device shows that it is playing, but you hear nothing, try `mp3`. This has
+been reported with `aac` on Chromecast Audio devices.
+
 ## Known issues and limitations
 
 - This app does support ARM-based devices, nevertheless, they must
