@@ -25,19 +25,19 @@ fi
 # Find the matching AirCast log level
 if bashio::config.exists 'log_level'; then
     case "$(bashio::string.lower "$(bashio::config 'log_level')")" in
-        all|trace)
+        all | trace)
             options+=(-d 'all=sdebug')
             ;;
         debug)
             options+=(-d 'all=debug')
             ;;
-        info|notice)
+        info | notice)
             options+=(-d 'all=info')
             ;;
         warning)
             options+=(-d 'all=warn')
             ;;
-        error|fatal|off)
+        error | fatal | off)
             options+=(-d 'all=error')
             ;;
     esac
